@@ -1,5 +1,13 @@
 #include <Arduino.h>
 
+// Project: LED Flicker
+// Description: This code will create a flickering effect on multiple LEDs
+//              connected to PWM pins on an Arduino Nano board.
+//              Each LED can have its own flicker intensity range.
+//              The flickering effect is achieved by randomly changing the brightness
+//              of each LED within its specified range at regular intervals.
+
+
 // Function Prototypes
 void writeFlicker( int currLed, int flickerMin, int flickerMax);
 
