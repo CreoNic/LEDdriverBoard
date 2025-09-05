@@ -1,0 +1,7 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+J1,PinHeader_1x08_P2.54mm_Vertical,1,~,C2905487
+J2,PinHeader_2x06_P2.54mm_Vertical,1,~,C5224012
+"Q1, Q2, Q3, Q4, Q5, Q6",SOT-23,6,BSS138,C82045
+"R1, R2, R3, R4, R5, R6",0603,6,180,C22828
+"R10, R11, R12, R7, R8, R9",0603,6,270,C22966
+"R13, R14, R15, R16, R17, R18",0603,6,10k,C98220
